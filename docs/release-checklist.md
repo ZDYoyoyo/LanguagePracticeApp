@@ -10,7 +10,7 @@
       - 套件名稱 `io.github.zdyoyoyo.englishpractice`（沒有 .debug）
       - SHA-1：上傳金鑰的 SHA-1（寫在 `RELEASE_SECRETS.txt`）
 - [ ] **測試 release 版**：Releases 頁面的 `EnglishPractice-release-test.apk`（和測試版可以同時安裝），確認能作答、Google 登入、提醒都正常
-- [ ] **隱私權政策**：把 `docs/privacy-policy.md` 的「開發者」改成你在 Play 上的開發者名稱，第 7 段選「13 歲以上」版本
+- [x] **隱私權政策**：把 `docs/privacy-policy.md` 的「開發者」改成你在 Play 上的開發者名稱，第 7 段選「13 歲以上」版本
 
 ## B. Play Console 帳號
 - [ ] 到 https://play.google.com/console 註冊**個人**開發者帳號（一次性 25 美元，要身分驗證，可能要等幾天）
