@@ -1,10 +1,10 @@
-# 隱私權政策（草稿）／ Privacy Policy (Draft)
+# 隱私權政策／ Privacy Policy
 
 > 本政策適用於 Android App「英語練習」（English Practice）。
 > This policy applies to the Android app "English Practice".
 
-最後更新 / Last updated：2026-11-23
-開發者 / Developer：ZDYoyoyo（個人開發者 / independent developer）
+最後更新 / Last updated：2026-11-30
+開發者 / Developer：DYoyo Studio（個人開發者 / independent developer）
 聯絡信箱 / Contact：zhongtiandada@gmail.com
 
 ---
