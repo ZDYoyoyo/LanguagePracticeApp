@@ -17,12 +17,10 @@ The App has no account system and the developer runs no servers. **Your learning
 4. **需要協助？** 寄信到 **zhongtiandada@gmail.com**，主旨寫「刪除資料」。因為開發者沒有保存你的學習資料，我們會回信說明上述步驟；若你曾寄信給我們，也可以要求刪除那些往來信件。
 
 ## 會刪除與保留的資料
-| 資料 | 刪除方式 | 保留 |
-|---|---|---|
-| 手機上的學習資料與設定 | 步驟 1，立即刪除 | 不保留 |
-| Google Drive 備份檔 | 步驟 2，立即刪除 | 不保留 |
-| 你寄給開發者的 Email | 來信要求即刪除 | 未要求時保留最多 2 年，用於回覆與改進 App |
-| 廣告資料（由 Google AdMob 處理，例如廣告 ID） | 開發者無法存取；請到手機「設定 → Google → 廣告」刪除或重設廣告 ID | 依 Google 隱私權政策 |
+- **手機上的學習資料與設定**：步驟 1，立即刪除；不保留。
+- **Google Drive 備份檔**：步驟 2，立即刪除；不保留。
+- **你寄給開發者的 Email**：來信要求即刪除；未要求時保留最多 2 年，用於回覆與改進 App。
+- **廣告資料**（由 Google AdMob 處理，例如廣告 ID）：開發者無法存取；請到手機「設定 → Google → 廣告」刪除或重設廣告 ID；保留期間依 Google 隱私權政策。
 
 ---
 
@@ -33,9 +31,7 @@ The App has no account system and the developer runs no servers. **Your learning
 4. **Need help?** Email **zhongtiandada@gmail.com** with the subject "Delete my data".
 
 ## What is deleted or kept
-| Data | How it is deleted | Retention |
-|---|---|---|
-| Learning data and settings on the phone | Step 1, immediately | None |
-| Google Drive backup file | Step 2, immediately | None |
-| Emails you sent to the developer | Deleted on request | Otherwise kept up to 2 years to reply and improve the App |
-| Ad data (handled by Google AdMob, e.g. advertising ID) | Not accessible to the developer; delete or reset your advertising ID in phone Settings → Google → Ads | Per Google's privacy policy |
+- **Learning data and settings on the phone**: Step 1, deleted immediately; nothing kept.
+- **Google Drive backup file**: Step 2, deleted immediately; nothing kept.
+- **Emails you sent to the developer**: deleted on request; otherwise kept up to 2 years to reply and improve the App.
+- **Ad data** (handled by Google AdMob, e.g. advertising ID): not accessible to the developer; delete or reset your advertising ID in phone Settings → Google → Ads; retained per Google's privacy policy.
