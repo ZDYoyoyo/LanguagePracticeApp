@@ -59,6 +59,7 @@ import io.github.zdyoyoyo.englishpractice.notify.ReminderNotifier
 @Composable
 fun SettingsScreen(
     onBack: () -> Unit,
+    onLicenses: () -> Unit = {},
     vm: SettingsViewModel = viewModel(factory = SettingsViewModel.Factory),
 ) {
     val s by vm.ui.collectAsStateWithLifecycle()
@@ -227,8 +228,14 @@ fun SettingsScreen(
             Text("學習紀錄只存在這支手機（以及你登入後自己的 Google Drive）。移除 App 會一併刪除手機上的資料。",
                 style = MaterialTheme.typography.bodySmall)
             OutlinedButton(onClick = { confirmClear = true }) { Text("清除這支手機上的學習資料") }
-            if (BuildConfig.PRIVACY_POLICY_URL.isNotBlank()) {
-                TextButton(onClick = { uriHandler.openUri(BuildConfig.PRIVACY_POLICY_URL) }) { Text("隱私權政策") }
+            Row {
+                if (BuildConfig.PRIVACY_POLICY_URL.isNotBlank()) {
+                    TextButton(onClick = { uriHandler.openUri(BuildConfig.PRIVACY_POLICY_URL) }) { Text("隱私權政策") }
+                }
+                if (BuildConfig.TERMS_URL.isNotBlank()) {
+                    TextButton(onClick = { uriHandler.openUri(BuildConfig.TERMS_URL) }) { Text("使用條款") }
+                }
+                TextButton(onClick = onLicenses) { Text("開源授權") }
             }
             Text("版本 ${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodySmall)
         }
