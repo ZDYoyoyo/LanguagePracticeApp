@@ -22,6 +22,7 @@ import io.github.zdyoyoyo.englishpractice.ui.pk.PkScreen
 import io.github.zdyoyoyo.englishpractice.ui.practice.PracticeSetupScreen
 import io.github.zdyoyoyo.englishpractice.ui.quiz.QuizScreen
 import io.github.zdyoyoyo.englishpractice.ui.settings.SettingsScreen
+import io.github.zdyoyoyo.englishpractice.ui.licenses.LicensesScreen
 import io.github.zdyoyoyo.englishpractice.ui.stats.StatsScreen
 import io.github.zdyoyoyo.englishpractice.ui.words.WordListScreen
 import io.github.zdyoyoyo.englishpractice.ui.wrongbook.WrongBookScreen
@@ -139,6 +140,9 @@ fun AppNavHost(pendingOpen: String? = null, onPendingOpenHandled: () -> Unit = {
             )
         }
         composable<WordListRoute> { WordListScreen(onBack = { nav.popBackStack() }) }
-        composable<SettingsRoute> { SettingsScreen(onBack = { nav.popBackStack() }) }
+        composable<SettingsRoute> {
+            SettingsScreen(onBack = { nav.popBackStack() }, onLicenses = { nav.navigate(LicensesRoute) })
+        }
+        composable<LicensesRoute> { LicensesScreen(onBack = { nav.popBackStack() }) }
     }
 }

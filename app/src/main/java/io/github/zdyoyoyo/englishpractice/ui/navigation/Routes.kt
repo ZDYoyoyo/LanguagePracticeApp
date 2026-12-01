@@ -17,6 +17,7 @@ import kotlinx.serialization.Serializable
 @Serializable object AchievementsRoute
 @Serializable object FlashcardsRoute
 @Serializable object DictationRoute
+@Serializable object LicensesRoute
 
 @Serializable
 data class QuizRoute(

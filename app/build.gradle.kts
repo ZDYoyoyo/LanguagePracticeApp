@@ -44,6 +44,7 @@ android {
         buildConfigField("String", "ADS_MAX_CONTENT_RATING", "\"${gradleProp("adsMaxContentRating", "G")}\"")
         buildConfigField("String", "SUPPORT_EMAIL", "\"${gradleProp("supportEmail", "")}\"")
         buildConfigField("String", "PRIVACY_POLICY_URL", "\"${gradleProp("privacyPolicyUrl", "")}\"")
+        buildConfigField("String", "TERMS_URL", "\"${gradleProp("termsUrl", "")}\"")
     }
 
     // 簽章設定：keystore 檔一律不進版控，路徑與密碼從 local.properties 或環境變數（GitHub Actions Secrets）讀取

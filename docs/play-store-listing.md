@@ -133,3 +133,4 @@ TOEIC is a registered trademark of ETS. This app is an independent practice tool
 - **聯絡電子郵件**：zhongtiandada@gmail.com
 - **刪除資料網址**（資料安全性表單）：`https://zdyoyoyo.github.io/LanguagePracticeApp/data-deletion.html`
 - **隱私權政策網址**：`https://zdyoyoyo.github.io/LanguagePracticeApp/privacy-policy.html`
+- **使用條款網址**：`https://zdyoyoyo.github.io/LanguagePracticeApp/terms.html`（App 設定頁也有連結）
