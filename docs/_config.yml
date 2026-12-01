@@ -1,0 +1,4 @@
+# GitHub Pages（Settings → Pages → main / docs）：把這個資料夾的 .md 轉成網頁
+# 隱私權政策與刪除資料頁面要給 Google Play 審查機器人讀，GitHub 的 blob 頁面會對它回 503，所以改用 Pages
+title: 英語練習 English Practice
+description: DYoyo Studio

@@ -98,4 +98,5 @@ PRIVACY FIRST
 - **應用程式類別**：教育（Education）
 - **標記**：語言學習、教育
 - **聯絡電子郵件**：zhongtiandada@gmail.com
-- **隱私權政策網址**：`https://github.com/ZDYoyoyo/LanguagePracticeApp/blob/main/docs/privacy-policy.md`
+- **刪除資料網址**（資料安全性表單）：`https://zdyoyoyo.github.io/LanguagePracticeApp/data-deletion.html`
+- **隱私權政策網址**：`https://zdyoyoyo.github.io/LanguagePracticeApp/privacy-policy.html`
