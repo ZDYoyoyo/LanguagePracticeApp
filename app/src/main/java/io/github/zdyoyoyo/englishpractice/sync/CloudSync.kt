@@ -54,7 +54,11 @@ class CloudSync(
             _status.update { it.copy(email = account.email, message = "已登入 ${account.email}") }
             syncNow()
         } catch (e: GetCredentialCancellationException) {
-            // 使用者自己取消，不顯示錯誤
+            // 使用者自己取消不顯示錯誤；但 Google Cloud 的 SHA-1 設定不符時，Google 也會回「取消」
+            // （訊息像 "[16] Account reauth failed."），這種情況要提示，不然看起來像「按了沒反應」
+            if (looksLikeConfigError(e.message)) {
+                _status.update { it.copy(message = "登入失敗：${e.message}（可能是 Google Cloud 的 Android 用戶端 SHA-1 尚未設定或還沒生效）") }
+            }
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -162,5 +166,11 @@ class CloudSync(
             "操作失敗：${e.message}"
         }
         _status.update { it.copy(busy = false, lastSyncedAt = prefs.lastSyncedAt, message = msg ?: it.message) }
+    }
+
+    companion object {
+        /** Google 回傳的「取消」其實是設定錯誤（訊息以錯誤代碼開頭，例如 "[16] Account reauth failed."） */
+        fun looksLikeConfigError(message: String?): Boolean =
+            message != null && (message.trimStart().startsWith("[") || message.contains("reauth", ignoreCase = true))
     }
 }
