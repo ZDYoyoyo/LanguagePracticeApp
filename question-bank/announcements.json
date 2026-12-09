@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "announcements": [
     {
-      "id": "2026-11-bank-812",
-      "title": "題庫更新：800+ 題",
-      "body": "新增多益 Part 3 圖表題與 Part 7 雙篇閱讀，共 812 題。試試看新題型吧！",
+      "id": "2026-12-bank-913",
+      "title": "題庫更新：900+ 題",
+      "body": "新增 100 題：Part 2～7 新題目、片語填空與職場慣用語。感謝測試期間的支持！",
       "actionLabel": "去做題",
       "action": "practice",
-      "start": "2026-11-26",
-      "end": "2026-12-31",
+      "start": "2026-12-09",
+      "end": "2027-01-15",
       "notify": true
     }
   ]

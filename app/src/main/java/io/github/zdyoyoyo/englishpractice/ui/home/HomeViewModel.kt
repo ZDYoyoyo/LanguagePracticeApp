@@ -76,6 +76,10 @@ class HomeViewModel(
     fun onAnnouncementShown(id: String) = announcementRepo.markSeen(id)
     fun dismissAnnouncement(id: String) = announcementRepo.dismiss(id)
 
+    /** 上次檢查線上題庫與公告的時間：從背景切回來時，超過 [REMOTE_CHECK_INTERVAL_MS] 才再檢查一次 */
+    // 要宣告在 init 之前，否則 init 設的值會被這裡的初始值蓋掉
+    private var lastRemoteCheckAt = 0L
+
     private val bankMessage = MutableStateFlow<String?>(null)
     /** 「今天」也是狀態：App 跨過午夜回到首頁時重新計算 */
     private val today = MutableStateFlow(clock.today().toEpochDay())
@@ -123,6 +127,7 @@ class HomeViewModel(
             bank.ensureLoaded()
             refreshBank()
         }
+        lastRemoteCheckAt = clock.nowMillis()
         viewModelScope.launch {
             announcementRepo.loadCached()
             announcementRepo.refresh()
@@ -155,6 +160,12 @@ class HomeViewModel(
 
     fun onResume() {
         today.value = clock.today().toEpochDay()
+        val now = clock.nowMillis()
+        if (lastRemoteCheckAt != 0L && now - lastRemoteCheckAt >= REMOTE_CHECK_INTERVAL_MS) {
+            lastRemoteCheckAt = now
+            refreshBank()
+            viewModelScope.launch { announcementRepo.refresh() }
+        }
         // 回到首頁時檢查成就（例如連續打卡天數類的）
         viewModelScope.launch {
             val fresh = achievementsRepo.checkAndUnlock()
@@ -175,6 +186,9 @@ class HomeViewModel(
     }
 
     companion object {
+        /** App 一直開在背景時，切回首頁最多每 5 分鐘檢查一次新題庫與公告 */
+        const val REMOTE_CHECK_INTERVAL_MS = 5 * 60 * 1000L
+
         val Factory = viewModelFactory {
             initializer {
                 val c = appContainer()

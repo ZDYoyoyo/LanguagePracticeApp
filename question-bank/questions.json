@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": 12,
-  "updatedAt": "2026-11-26",
+  "version": 13,
+  "updatedAt": "2026-12-09",
   "questions": [
     {
       "id": "voc-0001",
@@ -24352,6 +24352,2975 @@
       "skills": [
         "part3",
         "detail"
+      ]
+    },
+    {
+      "id": "toeic-voc-255",
+      "type": "vocabulary",
+      "prompt": "What does \"accommodation\" mean?",
+      "word": "accommodation",
+      "options": [
+        "歡呼",
+        "累積",
+        "指控",
+        "住宿"
+      ],
+      "answer": "住宿",
+      "explanation": "accommodation（n.）住宿。例：The price includes accommodation and meals.",
+      "optionNotes": {
+        "累積": "「累積」的英文是 accumulation",
+        "指控": "「指控」的英文是 accusation",
+        "歡呼": "「歡呼」的英文是 acclamation"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "travel"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-256",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「遵守；堅持」.",
+      "word": "adhere",
+      "options": [
+        "adhere",
+        "admire",
+        "adapt",
+        "adjust"
+      ],
+      "answer": "adhere",
+      "explanation": "adhere（v.）遵守；堅持。例：All staff must adhere to the safety rules.",
+      "optionNotes": {
+        "adapt": "adapt：適應",
+        "adjust": "adjust：調整",
+        "admire": "admire：欽佩"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-257",
+      "type": "vocabulary",
+      "prompt": "What does \"aggressive\" mean?",
+      "word": "aggressive",
+      "options": [
+        "令人印象深刻的",
+        "進步的",
+        "積極進取的；侵略性的",
+        "過度的"
+      ],
+      "answer": "積極進取的；侵略性的",
+      "explanation": "aggressive（adj.）積極進取的；侵略性的。例：The company has an aggressive marketing strategy.",
+      "optionNotes": {
+        "進步的": "「進步的」的英文是 progressive",
+        "過度的": "「過度的」的英文是 excessive",
+        "令人印象深刻的": "「令人印象深刻的」的英文是 impressive"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "marketing"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-258",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「充足的」.",
+      "word": "ample",
+      "options": [
+        "amble",
+        "sample",
+        "ample",
+        "simple"
+      ],
+      "answer": "ample",
+      "explanation": "ample（adj.）充足的。例：There is ample parking behind the building.",
+      "optionNotes": {
+        "simple": "simple：簡單的",
+        "sample": "sample：樣品",
+        "amble": "amble：漫步"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-259",
+      "type": "vocabulary",
+      "prompt": "What does \"assembly\" mean?",
+      "word": "assembly",
+      "options": [
+        "假設",
+        "協助",
+        "組裝；集會",
+        "評估"
+      ],
+      "answer": "組裝；集會",
+      "explanation": "assembly（n.）組裝；集會。例：Assembly instructions are included in the box.",
+      "optionNotes": {
+        "評估": "「評估」的英文是 assessment",
+        "協助": "「協助」的英文是 assistance",
+        "假設": "「假設」的英文是 assumption"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-260",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「積壓的工作」.",
+      "word": "backlog",
+      "options": [
+        "blog",
+        "backlog",
+        "background",
+        "backup"
+      ],
+      "answer": "backlog",
+      "explanation": "backlog（n.）積壓的工作。例：We have a backlog of orders to process.",
+      "optionNotes": {
+        "blog": "blog：部落格",
+        "backup": "backup：備份",
+        "background": "background：背景"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-261",
+      "type": "vocabulary",
+      "prompt": "What does \"banquet\" mean?",
+      "word": "banquet",
+      "options": [
+        "宴會",
+        "花束",
+        "毯子",
+        "籃子"
+      ],
+      "answer": "宴會",
+      "explanation": "banquet（n.）宴會。例：The awards banquet will be held at the Grand Hotel.",
+      "optionNotes": {
+        "花束": "「花束」的英文是 bouquet",
+        "籃子": "「籃子」的英文是 basket",
+        "毯子": "「毯子」的英文是 blanket"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-262",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「貨物」.",
+      "word": "cargo",
+      "options": [
+        "garage",
+        "carton",
+        "career",
+        "cargo"
+      ],
+      "answer": "cargo",
+      "explanation": "cargo（n.）貨物。例：The ship was carrying cargo to Singapore.",
+      "optionNotes": {
+        "carton": "carton：紙箱",
+        "garage": "garage：車庫",
+        "career": "career：職業"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-263",
+      "type": "vocabulary",
+      "prompt": "What does \"clientele\" mean?",
+      "word": "clientele",
+      "options": [
+        "（總稱）客戶群",
+        "客戶（個人）",
+        "清楚",
+        "臨床的"
+      ],
+      "answer": "（總稱）客戶群",
+      "explanation": "clientele（n.）（總稱）客戶群。例：The restaurant has a loyal clientele.",
+      "optionNotes": {
+        "客戶（個人）": "「客戶（個人）」的英文是 client",
+        "臨床的": "「臨床的」的英文是 clinical",
+        "清楚": "「清楚」的英文是 clarity"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-264",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「商品；原物料」.",
+      "word": "commodity",
+      "options": [
+        "commodity",
+        "community",
+        "comedy",
+        "commute"
+      ],
+      "answer": "commodity",
+      "explanation": "commodity（n.）商品；原物料。例：Oil is one of the world's most traded commodities.",
+      "optionNotes": {
+        "community": "community：社區",
+        "commute": "commute：通勤",
+        "comedy": "comedy：喜劇"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-265",
+      "type": "vocabulary",
+      "prompt": "What does \"congestion\" mean?",
+      "word": "congestion",
+      "options": [
+        "壅塞",
+        "連接",
+        "建議",
+        "消化"
+      ],
+      "answer": "壅塞",
+      "explanation": "congestion（n.）壅塞。例：Traffic congestion is worse during rush hour.",
+      "optionNotes": {
+        "建議": "「建議」的英文是 suggestion",
+        "消化": "「消化」的英文是 digestion",
+        "連接": "「連接」的英文是 connection"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "travel"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-266",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「標準（複數）」.",
+      "word": "criteria",
+      "options": [
+        "criterion",
+        "critic",
+        "cafeteria",
+        "criteria"
+      ],
+      "answer": "criteria",
+      "explanation": "criteria（n.）標準（複數）。例：Applicants must meet all the criteria.",
+      "optionNotes": {
+        "critic": "critic：評論家",
+        "cafeteria": "cafeteria：自助餐廳",
+        "criterion": "criterion：標準（單數）"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-267",
+      "type": "vocabulary",
+      "prompt": "What does \"decline\" mean?",
+      "word": "decline",
+      "options": [
+        "宣布",
+        "下降；婉拒",
+        "決定",
+        "定義"
+      ],
+      "answer": "下降；婉拒",
+      "explanation": "decline（v.）下降；婉拒。例：Sales declined by 5% last quarter.",
+      "optionNotes": {
+        "決定": "「決定」的英文是 decide",
+        "宣布": "「宣布」的英文是 declare",
+        "定義": "「定義」的英文是 define"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-268",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「指定」.",
+      "word": "designate",
+      "options": [
+        "designer",
+        "decorate",
+        "designate",
+        "dedicate"
+      ],
+      "answer": "designate",
+      "explanation": "designate（v.）指定。例：This area is designated for smoking.",
+      "optionNotes": {
+        "dedicate": "dedicate：奉獻",
+        "decorate": "decorate：裝飾",
+        "designer": "designer：設計師"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-269",
+      "type": "vocabulary",
+      "prompt": "What does \"disruption\" mean?",
+      "word": "disruption",
+      "options": [
+        "中斷；干擾",
+        "分配",
+        "破壞",
+        "描述"
+      ],
+      "answer": "中斷；干擾",
+      "explanation": "disruption（n.）中斷；干擾。例：We apologize for the disruption to service.",
+      "optionNotes": {
+        "描述": "「描述」的英文是 description",
+        "分配": "「分配」的英文是 distribution",
+        "破壞": "「破壞」的英文是 destruction"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-270",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「股利」.",
+      "word": "dividend",
+      "options": [
+        "divide",
+        "diligent",
+        "division",
+        "dividend"
+      ],
+      "answer": "dividend",
+      "explanation": "dividend（n.）股利。例：Shareholders will receive a dividend in June.",
+      "optionNotes": {
+        "divide": "divide：分割",
+        "division": "division：部門",
+        "diligent": "diligent：勤奮的"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-271",
+      "type": "vocabulary",
+      "prompt": "What does \"enhance\" mean?",
+      "word": "enhance",
+      "options": [
+        "進入",
+        "前進",
+        "提升；增強",
+        "增強劑"
+      ],
+      "answer": "提升；增強",
+      "explanation": "enhance（v.）提升；增強。例：The new design will enhance user experience.",
+      "optionNotes": {
+        "增強劑": "「增強劑」的英文是 enhancer",
+        "前進": "「前進」的英文是 advance",
+        "進入": "「進入」的英文是 enter"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-272",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「免除的」.",
+      "word": "exempt",
+      "options": [
+        "attempt",
+        "exempted",
+        "exact",
+        "exempt"
+      ],
+      "answer": "exempt",
+      "explanation": "exempt（adj.）免除的。例：Small businesses are exempt from this tax.",
+      "optionNotes": {
+        "exact": "exact：精確的",
+        "exempted": "exempted：被免除（過去式）",
+        "attempt": "attempt：嘗試"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-273",
+      "type": "vocabulary",
+      "prompt": "What does \"fabric\" mean?",
+      "word": "fabric",
+      "options": [
+        "工廠",
+        "極好的",
+        "瘋狂的",
+        "布料"
+      ],
+      "answer": "布料",
+      "explanation": "fabric（n.）布料。例：This jacket is made of waterproof fabric.",
+      "optionNotes": {
+        "工廠": "「工廠」的英文是 factory",
+        "極好的": "「極好的」的英文是 fabulous",
+        "瘋狂的": "「瘋狂的」的英文是 frantic"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-274",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「講義；發放的資料」.",
+      "word": "handout",
+      "options": [
+        "handout",
+        "handle",
+        "headline",
+        "hangout"
+      ],
+      "answer": "handout",
+      "explanation": "handout（n.）講義；發放的資料。例：Please read the handout before the seminar.",
+      "optionNotes": {
+        "handle": "handle：把手",
+        "hangout": "hangout：聚會處",
+        "headline": "headline：標題"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "school"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-275",
+      "type": "vocabulary",
+      "prompt": "What does \"incur\" mean?",
+      "word": "incur",
+      "options": [
+        "再發生",
+        "投保",
+        "招致（費用、損失）",
+        "發生"
+      ],
+      "answer": "招致（費用、損失）",
+      "explanation": "incur（v.）招致（費用、損失）。例：Late payments may incur additional fees.",
+      "optionNotes": {
+        "發生": "「發生」的英文是 occur",
+        "再發生": "「再發生」的英文是 recur",
+        "投保": "「投保」的英文是 insure"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-276",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「聯絡人；聯繫」.",
+      "word": "liaison",
+      "options": [
+        "liaison",
+        "reason",
+        "license",
+        "lesson"
+      ],
+      "answer": "liaison",
+      "explanation": "liaison（n.）聯絡人；聯繫。例：She acts as a liaison between the two departments.",
+      "optionNotes": {
+        "license": "license：執照",
+        "lesson": "lesson：課程",
+        "reason": "reason：理由"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-277",
+      "type": "vocabulary",
+      "prompt": "What does \"mediate\" mean?",
+      "word": "mediate",
+      "options": [
+        "用藥",
+        "立即的",
+        "冥想",
+        "調解"
+      ],
+      "answer": "調解",
+      "explanation": "mediate（v.）調解。例：A manager was asked to mediate the dispute.",
+      "optionNotes": {
+        "冥想": "「冥想」的英文是 meditate",
+        "立即的": "「立即的」的英文是 immediate",
+        "用藥": "「用藥」的英文是 medicate"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-278",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「市立的；市政的」.",
+      "word": "municipal",
+      "options": [
+        "principal",
+        "multiple",
+        "musical",
+        "municipal"
+      ],
+      "answer": "municipal",
+      "explanation": "municipal（adj.）市立的；市政的。例：The municipal library is open until 9 p.m.",
+      "optionNotes": {
+        "multiple": "multiple：多個的",
+        "principal": "principal：主要的",
+        "musical": "musical：音樂的"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-279",
+      "type": "vocabulary",
+      "prompt": "What does \"perishable\" mean?",
+      "word": "perishable",
+      "options": [
+        "可出版的",
+        "可處罰的",
+        "易腐壞的",
+        "可擦亮的"
+      ],
+      "answer": "易腐壞的",
+      "explanation": "perishable（adj.）易腐壞的。例：Perishable goods must be kept refrigerated.",
+      "optionNotes": {
+        "可處罰的": "「可處罰的」的英文是 punishable",
+        "可擦亮的": "「可擦亮的」的英文是 polishable",
+        "可出版的": "「可出版的」的英文是 publishable"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-280",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「精通的」.",
+      "word": "proficient",
+      "options": [
+        "proficient",
+        "deficient",
+        "sufficient",
+        "efficient"
+      ],
+      "answer": "proficient",
+      "explanation": "proficient（adj.）精通的。例：She is proficient in three languages.",
+      "optionNotes": {
+        "efficient": "efficient：有效率的",
+        "sufficient": "sufficient：足夠的",
+        "deficient": "deficient：不足的"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-281",
+      "type": "vocabulary",
+      "prompt": "What does \"proximity\" mean?",
+      "word": "proximity",
+      "options": [
+        "宣傳",
+        "繁榮",
+        "鄰近",
+        "可能性"
+      ],
+      "answer": "鄰近",
+      "explanation": "proximity（n.）鄰近。例：The hotel's proximity to the airport is convenient.",
+      "optionNotes": {
+        "繁榮": "「繁榮」的英文是 prosperity",
+        "宣傳": "「宣傳」的英文是 publicity",
+        "可能性": "「可能性」的英文是 probability"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "travel"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-282",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「退款；回扣」.",
+      "word": "rebate",
+      "options": [
+        "relate",
+        "rebuild",
+        "rebate",
+        "debate"
+      ],
+      "answer": "rebate",
+      "explanation": "rebate（n.）退款；回扣。例：Customers can get a $20 rebate by mail.",
+      "optionNotes": {
+        "debate": "debate：辯論",
+        "relate": "relate：相關",
+        "rebuild": "rebuild：重建"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "marketing"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-voc-283",
+      "type": "vocabulary",
+      "prompt": "What does \"tariff\" mean?",
+      "word": "tariff",
+      "options": [
+        "關稅",
+        "警長",
+        "交通",
+        "極好的"
+      ],
+      "answer": "關稅",
+      "explanation": "tariff（n.）關稅。例：The government raised tariffs on imported steel.",
+      "optionNotes": {
+        "交通": "「交通」的英文是 traffic",
+        "極好的": "「極好的」的英文是 terrific",
+        "警長": "「警長」的英文是 sheriff"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "vocab-zh"
+      ]
+    },
+    {
+      "id": "toeic-voc-284",
+      "type": "vocabulary",
+      "prompt": "Choose the word that means 「營業額；人員流動率」.",
+      "word": "turnover",
+      "options": [
+        "turnover",
+        "takeover",
+        "turnout",
+        "overturn"
+      ],
+      "answer": "turnover",
+      "explanation": "turnover（n.）營業額；人員流動率。例：The company has a high staff turnover.",
+      "optionNotes": {
+        "takeover": "takeover：收購",
+        "turnout": "turnout：出席人數",
+        "overturn": "overturn：推翻"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "vocab-en"
+      ]
+    },
+    {
+      "id": "toeic-gra-177",
+      "type": "grammar",
+      "prompt": "The package should arrive ___ three to five business days.",
+      "options": [
+        "within",
+        "since",
+        "during",
+        "until"
+      ],
+      "answer": "within",
+      "explanation": "within + 一段時間：在…之內。",
+      "optionNotes": {
+        "during": "during 接事件或期間名詞（during the meeting）",
+        "until": "until 接時間點",
+        "since": "since 接過去的起點"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "toeic-gra-178",
+      "type": "grammar",
+      "prompt": "Ms. Tan is responsible ___ training new employees.",
+      "options": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "answer": "for",
+      "explanation": "be responsible for + N/V-ing：負責…",
+      "optionNotes": {
+        "of": "不說 responsible of",
+        "with": "不說 responsible with",
+        "to": "responsible to 是「對某人負責」，後面接人"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "toeic-gra-179",
+      "type": "grammar",
+      "prompt": "The manager suggested ___ the meeting until next week.",
+      "options": [
+        "postpone",
+        "postponed",
+        "to postpone",
+        "postponing"
+      ],
+      "answer": "postponing",
+      "explanation": "suggest + V-ing：建議做…",
+      "optionNotes": {
+        "to postpone": "suggest 後面不接 to V",
+        "postpone": "suggest 後面接 V-ing 或 that 子句",
+        "postponed": "suggest 後面接 V-ing"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "verb-form"
+      ]
+    },
+    {
+      "id": "toeic-gra-180",
+      "type": "grammar",
+      "prompt": "We are looking forward to ___ with your company.",
+      "options": [
+        "worked",
+        "working",
+        "work",
+        "be working"
+      ],
+      "answer": "working",
+      "explanation": "look forward to 的 to 是介系詞 → V-ing。",
+      "optionNotes": {
+        "work": "to 是介系詞，不接原形",
+        "worked": "不接過去式",
+        "be working": "to 是介系詞，不接 be V-ing"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "verb-form"
+      ]
+    },
+    {
+      "id": "toeic-gra-181",
+      "type": "grammar",
+      "prompt": "Had I known about the traffic, I ___ earlier.",
+      "options": [
+        "would have left",
+        "had left",
+        "would leave",
+        "will leave"
+      ],
+      "answer": "would have left",
+      "explanation": "Had I known = If I had known（倒裝的與過去相反假設）→ would have p.p.",
+      "optionNotes": {
+        "will leave": "假設語氣不用 will",
+        "had left": "主要子句要用 would have p.p.",
+        "would leave": "與現在相反才用 would + V"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "travel"
+      ],
+      "skills": [
+        "subjunctive"
+      ]
+    },
+    {
+      "id": "toeic-gra-182",
+      "type": "grammar",
+      "prompt": "The CEO insisted that every employee ___ the training.",
+      "options": [
+        "attended",
+        "attend",
+        "will attend",
+        "attends"
+      ],
+      "answer": "attend",
+      "explanation": "insist that + 主詞 + (should) + 原形動詞。",
+      "optionNotes": {
+        "attends": "insist that 後面用原形",
+        "attended": "insist that 後面用原形",
+        "will attend": "insist that 後面用原形"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "subjunctive"
+      ]
+    },
+    {
+      "id": "toeic-gra-183",
+      "type": "grammar",
+      "prompt": "The new printer is ___ faster than the old one.",
+      "options": [
+        "most",
+        "much",
+        "more",
+        "very"
+      ],
+      "answer": "much",
+      "explanation": "修飾比較級用 much / far / even。",
+      "optionNotes": {
+        "more": "faster 已經是比較級，不能再加 more",
+        "very": "very 不修飾比較級",
+        "most": "most 用於最高級"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "toeic-gra-184",
+      "type": "grammar",
+      "prompt": "This is the ___ interesting presentation I have ever seen.",
+      "options": [
+        "more",
+        "very",
+        "much",
+        "most"
+      ],
+      "answer": "most",
+      "explanation": "the + 最高級 + I have ever seen。",
+      "optionNotes": {
+        "more": "有 the 和 ever seen，要用最高級",
+        "much": "much 不能構成最高級",
+        "very": "very 不能構成最高級"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "toeic-gra-185",
+      "type": "grammar",
+      "prompt": "___ employees attended the seminar, so it was canceled.",
+      "options": [
+        "Little",
+        "Few",
+        "A little",
+        "A few"
+      ],
+      "answer": "Few",
+      "explanation": "Few + 可數複數 = 幾乎沒有（否定意味）→ 所以取消。",
+      "optionNotes": {
+        "A few": "a few 是「有一些」，語意和取消矛盾",
+        "Little": "little 接不可數名詞",
+        "A little": "a little 接不可數名詞"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "quantifier"
+      ]
+    },
+    {
+      "id": "toeic-gra-186",
+      "type": "grammar",
+      "prompt": "There is ___ information about the event on our website.",
+      "options": [
+        "few",
+        "a few",
+        "many",
+        "little"
+      ],
+      "answer": "little",
+      "explanation": "information 不可數 → little（很少）。",
+      "optionNotes": {
+        "few": "few 接可數複數",
+        "many": "many 接可數複數",
+        "a few": "a few 接可數複數"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "marketing"
+      ],
+      "skills": [
+        "quantifier"
+      ]
+    },
+    {
+      "id": "toeic-gra-187",
+      "type": "grammar",
+      "prompt": "The report, ___ was written by Mr. Kim, contains several errors.",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": "which",
+      "explanation": "逗號後的非限定子句，先行詞是物 → which。",
+      "optionNotes": {
+        "that": "that 不用在逗號後",
+        "who": "who 指人",
+        "what": "what 不接先行詞"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "relative"
+      ]
+    },
+    {
+      "id": "toeic-gra-188",
+      "type": "grammar",
+      "prompt": "Anyone ___ wants to join the trip should sign up by Friday.",
+      "options": [
+        "which",
+        "whom",
+        "whose",
+        "who"
+      ],
+      "answer": "who",
+      "explanation": "先行詞 anyone 是人，子句缺主詞 → who。",
+      "optionNotes": {
+        "which": "which 指物",
+        "whom": "whom 是受格",
+        "whose": "whose 後面要接名詞"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "relative"
+      ]
+    },
+    {
+      "id": "toeic-gra-189",
+      "type": "grammar",
+      "prompt": "Neither of the two candidates ___ enough experience.",
+      "options": [
+        "has",
+        "having",
+        "are having",
+        "have"
+      ],
+      "answer": "has",
+      "explanation": "neither of + 複數名詞，正式用法接單數動詞。",
+      "optionNotes": {
+        "have": "neither 當主詞用單數動詞（正式）",
+        "are having": "have 表示「擁有」不用進行式",
+        "having": "缺少主要動詞"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "agreement"
+      ]
+    },
+    {
+      "id": "toeic-gra-190",
+      "type": "grammar",
+      "prompt": "The news about the merger ___ surprising.",
+      "options": [
+        "was",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answer": "was",
+      "explanation": "news 是不可數名詞，動詞用單數。",
+      "optionNotes": {
+        "were": "news 是單數",
+        "are": "news 是單數",
+        "have been": "news 是單數"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "agreement"
+      ]
+    },
+    {
+      "id": "toeic-gra-191",
+      "type": "grammar",
+      "prompt": "The conference room is being ___ right now.",
+      "options": [
+        "clean",
+        "to clean",
+        "cleaning",
+        "cleaned"
+      ],
+      "answer": "cleaned",
+      "explanation": "be being + p.p.：現在進行式被動。",
+      "optionNotes": {
+        "cleaning": "房間不會自己打掃，要被動",
+        "clean": "being 後接過去分詞",
+        "to clean": "being 後接過去分詞"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "passive"
+      ]
+    },
+    {
+      "id": "toeic-gra-192",
+      "type": "grammar",
+      "prompt": "Our products ___ in more than 30 countries.",
+      "options": [
+        "are selling",
+        "sold",
+        "are sold",
+        "sell"
+      ],
+      "answer": "are sold",
+      "explanation": "產品「被」銷售 → 被動語態。",
+      "optionNotes": {
+        "sell": "主動，產品不會自己賣",
+        "are selling": "主動進行式",
+        "sold": "缺少 be 動詞，且語態不清"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "passive"
+      ]
+    },
+    {
+      "id": "toeic-gra-193",
+      "type": "grammar",
+      "prompt": "Rarely ___ such a strong sales quarter.",
+      "options": [
+        "we saw",
+        "we have seen",
+        "have we seen",
+        "seen we have"
+      ],
+      "answer": "have we seen",
+      "explanation": "否定副詞 Rarely 放句首 → 倒裝：助動詞 + 主詞。",
+      "optionNotes": {
+        "we have seen": "Rarely 在句首要倒裝",
+        "we saw": "Rarely 在句首要倒裝",
+        "seen we have": "語序錯誤"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "inversion"
+      ]
+    },
+    {
+      "id": "toeic-gra-194",
+      "type": "grammar",
+      "prompt": "___ you need further assistance, please contact us.",
+      "options": [
+        "Should",
+        "Did",
+        "Would",
+        "Could"
+      ],
+      "answer": "Should",
+      "explanation": "Should you need… = If you should need…（倒裝的條件句，商業書信常用）。",
+      "optionNotes": {
+        "Would": "Would 不能這樣引導條件",
+        "Could": "Could 不能這樣引導條件",
+        "Did": "Did 不能這樣引導條件"
+      },
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "inversion"
+      ]
+    },
+    {
+      "id": "toeic-gra-195",
+      "type": "grammar",
+      "prompt": "The training was ___ useful for new employees.",
+      "options": [
+        "special",
+        "specialize",
+        "especially",
+        "specialty"
+      ],
+      "answer": "especially",
+      "explanation": "修飾形容詞 useful 要用副詞 → especially。",
+      "optionNotes": {
+        "special": "形容詞不能修飾形容詞",
+        "specialty": "名詞",
+        "specialize": "動詞"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "part-of-speech"
+      ]
+    },
+    {
+      "id": "toeic-gra-196",
+      "type": "grammar",
+      "prompt": "Please make a ___ before the deadline.",
+      "options": [
+        "decision",
+        "decide",
+        "decisive",
+        "decisively"
+      ],
+      "answer": "decision",
+      "explanation": "a + 名詞 → decision。",
+      "optionNotes": {
+        "decide": "動詞",
+        "decisive": "形容詞",
+        "decisively": "副詞"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "part-of-speech"
+      ]
+    },
+    {
+      "id": "toeic-cloze-036",
+      "type": "cloze",
+      "prompt": "The concert was sold ___ within an hour. (賣光)",
+      "options": [],
+      "answer": "out",
+      "acceptedAnswers": [
+        "out"
+      ],
+      "explanation": "be sold out：賣光、售罄。",
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "toeic-cloze-037",
+      "type": "cloze",
+      "prompt": "Please set ___ the projector before the meeting starts. (架設)",
+      "options": [],
+      "answer": "up",
+      "acceptedAnswers": [
+        "up"
+      ],
+      "explanation": "set up：架設、安裝。",
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "toeic-cloze-038",
+      "type": "cloze",
+      "prompt": "We have run ___ of printer paper. (用完)",
+      "options": [],
+      "answer": "out",
+      "acceptedAnswers": [
+        "out"
+      ],
+      "explanation": "run out of：用完。",
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "toeic-cloze-039",
+      "type": "cloze",
+      "prompt": "Could you go ___ the contract once more? (仔細檢查)",
+      "options": [],
+      "answer": "over",
+      "acceptedAnswers": [
+        "over",
+        "through"
+      ],
+      "explanation": "go over / go through：仔細檢查、審閱。",
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "toeic-cloze-040",
+      "type": "cloze",
+      "prompt": "He turned ___ the job offer because the salary was too low. (拒絕)",
+      "options": [],
+      "answer": "down",
+      "acceptedAnswers": [
+        "down"
+      ],
+      "explanation": "turn down：拒絕。",
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "phrasal-verb"
+      ]
+    },
+    {
+      "id": "toeic-cloze-041",
+      "type": "cloze",
+      "prompt": "Past tense of \"forecast\": Experts ___ strong growth last year.",
+      "options": [],
+      "answer": "forecast",
+      "acceptedAnswers": [
+        "forecast",
+        "forecasted"
+      ],
+      "explanation": "forecast 的過去式可以是 forecast（較常見）或 forecasted。",
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "word-form"
+      ]
+    },
+    {
+      "id": "toeic-cloze-042",
+      "type": "cloze",
+      "prompt": "Noun form of \"approve\": We are waiting for the manager's ___.",
+      "options": [],
+      "answer": "approval",
+      "acceptedAnswers": [
+        "approval"
+      ],
+      "explanation": "approve（v.）→ approval（n.）核准。",
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "word-form"
+      ]
+    },
+    {
+      "id": "toeic-cloze-043",
+      "type": "cloze",
+      "prompt": "Adjective form of \"economy\" (節省的): This car is very ___ on fuel.",
+      "options": [],
+      "answer": "economical",
+      "acceptedAnswers": [
+        "economical"
+      ],
+      "explanation": "economical：節省的、經濟實惠的；economic：經濟（學）上的。",
+      "difficulty": 3,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "word-form"
+      ]
+    },
+    {
+      "id": "toeic-cloze-044",
+      "type": "cloze",
+      "prompt": "Noun form of \"maintain\" is \"maintenance\"; noun form of \"attend\" (出席人數) is ___.",
+      "options": [],
+      "answer": "attendance",
+      "acceptedAnswers": [
+        "attendance"
+      ],
+      "explanation": "attend（v.）→ attendance（n.）出席、出席人數。",
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "word-form"
+      ]
+    },
+    {
+      "id": "toeic-cloze-045",
+      "type": "cloze",
+      "prompt": "Adverb form of \"punctual\": Please arrive ___.",
+      "options": [],
+      "answer": "punctually",
+      "acceptedAnswers": [
+        "punctually"
+      ],
+      "explanation": "punctual（adj.）→ punctually（adv.）準時地。",
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "word-form"
+      ]
+    },
+    {
+      "id": "toeic-mc-031",
+      "type": "multiple_choice",
+      "prompt": "\"Let's keep each other in the loop.\" What does the speaker mean?",
+      "options": [
+        "我們隨時互相通知最新進度",
+        "我們一起去繞圈跑步",
+        "我們重複做同一件事",
+        "我們把這件事保密"
+      ],
+      "answer": "我們隨時互相通知最新進度",
+      "explanation": "keep someone in the loop：讓某人隨時掌握最新消息。",
+      "optionNotes": {
+        "我們一起去繞圈跑步": "loop 的字面陷阱",
+        "我們重複做同一件事": "loop（迴圈）的聯想陷阱",
+        "我們把這件事保密": "意思剛好相反"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "toeic-mc-032",
+      "type": "multiple_choice",
+      "prompt": "\"This task is a piece of cake.\" What does this mean?",
+      "options": [
+        "這件工作只完成一部分",
+        "這件工作很簡單",
+        "這件工作很麻煩",
+        "這件工作是做蛋糕"
+      ],
+      "answer": "這件工作很簡單",
+      "explanation": "a piece of cake：小事一樁、很簡單。",
+      "optionNotes": {
+        "這件工作是做蛋糕": "字面直翻的陷阱",
+        "這件工作只完成一部分": "a piece 的字面陷阱",
+        "這件工作很麻煩": "意思相反"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "toeic-mc-033",
+      "type": "multiple_choice",
+      "prompt": "\"We're back to square one.\" What does the speaker mean?",
+      "options": [
+        "一切又要從頭開始",
+        "我們終於完成了",
+        "我們拿了第一名",
+        "我們回到一號會議室"
+      ],
+      "answer": "一切又要從頭開始",
+      "explanation": "back to square one：回到原點、從頭來過。",
+      "optionNotes": {
+        "我們回到一號會議室": "字面陷阱",
+        "我們拿了第一名": "one 的聯想陷阱",
+        "我們終於完成了": "意思相反"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "toeic-mc-034",
+      "type": "multiple_choice",
+      "prompt": "\"Can you cover for me tomorrow?\" What is the speaker asking?",
+      "options": [
+        "明天可以幫我付錢嗎",
+        "明天可以幫我保密嗎",
+        "明天可以幫我代班嗎",
+        "明天可以幫我蓋東西嗎"
+      ],
+      "answer": "明天可以幫我代班嗎",
+      "explanation": "cover for someone：代替某人的工作。",
+      "optionNotes": {
+        "明天可以幫我蓋東西嗎": "cover 的字面陷阱",
+        "明天可以幫我付錢嗎": "那是 cover the cost",
+        "明天可以幫我保密嗎": "cover up 才有隱瞞的意思"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "toeic-mc-035",
+      "type": "multiple_choice",
+      "prompt": "\"The deal fell through.\" What happened?",
+      "options": [
+        "交易破局了",
+        "交易很成功",
+        "交易掉在地上",
+        "交易延期了"
+      ],
+      "answer": "交易破局了",
+      "explanation": "fall through：（計畫、交易）告吹、失敗。",
+      "optionNotes": {
+        "交易很成功": "意思相反",
+        "交易掉在地上": "fall 的字面陷阱",
+        "交易延期了": "延期是 postponed"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "idiom"
+      ]
+    },
+    {
+      "id": "toeic-listen-168",
+      "type": "multiple_choice",
+      "passage": "M: When is the new store opening?",
+      "glossary": {
+        "open": "開幕"
+      },
+      "passageTranslation": "男：新店什麼時候開幕？\n（正解：下個月初。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "On Fifth Avenue.",
+        "Yes, it's open now.",
+        "Early next month.",
+        "The store manager."
+      ],
+      "answer": "Early next month.",
+      "explanation": "When 問時間 → 回答時間。",
+      "optionNotes": {
+        "On Fifth Avenue.": "回答地點",
+        "Yes, it's open now.": "When 問句不能用 Yes 回答",
+        "The store manager.": "回答人"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-169",
+      "type": "multiple_choice",
+      "passage": "W: Who approved the budget for this project?",
+      "glossary": {
+        "approve": "核准",
+        "budget": "預算"
+      },
+      "passageTranslation": "女：這個專案的預算是誰核准的？\n（正解：財務長。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "In the budget meeting.",
+        "The finance director did.",
+        "About ten thousand dollars.",
+        "It was approved yesterday."
+      ],
+      "answer": "The finance director did.",
+      "explanation": "Who 問人 → 回答人。",
+      "optionNotes": {
+        "About ten thousand dollars.": "回答金額",
+        "It was approved yesterday.": "回答時間",
+        "In the budget meeting.": "回答場合"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "finance"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-170",
+      "type": "multiple_choice",
+      "passage": "M: Why don't you take the afternoon off?",
+      "glossary": {
+        "take … off": "請假"
+      },
+      "passageTranslation": "男：你何不下午請個假？\n（正解：我很想，但我還有報告要寫完。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "Take it off the shelf.",
+        "At two in the afternoon.",
+        "Because it's raining.",
+        "I'd like to, but I have a report to finish."
+      ],
+      "answer": "I'd like to, but I have a report to finish.",
+      "explanation": "Why don't you…? 是建議 → 回應接受或婉拒。",
+      "optionNotes": {
+        "Because it's raining.": "把 Why 當成問原因的陷阱",
+        "Take it off the shelf.": "take off 的聲音陷阱",
+        "At two in the afternoon.": "afternoon 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "hr"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-171",
+      "type": "multiple_choice",
+      "passage": "W: How much does it cost to ship this box overseas?",
+      "glossary": {
+        "ship": "寄送",
+        "overseas": "海外"
+      },
+      "passageTranslation": "女：把這箱寄到海外要多少錢？\n（正解：要看重量。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "By airplane.",
+        "It depends on the weight.",
+        "About a week.",
+        "The box is too small."
+      ],
+      "answer": "It depends on the weight.",
+      "explanation": "How much 問價錢 → 「要看情況」是常見的間接回答。",
+      "optionNotes": {
+        "About a week.": "回答多久",
+        "By airplane.": "回答方式",
+        "The box is too small.": "box 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-172",
+      "type": "multiple_choice",
+      "passage": "M: Is this seat taken?",
+      "glossary": {
+        "taken": "有人坐"
+      },
+      "passageTranslation": "男：這個位子有人坐嗎？\n（正解：沒有，請坐。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "It's a comfortable seat.",
+        "I'll take the bus.",
+        "No, please go ahead.",
+        "Yes, I took it yesterday."
+      ],
+      "answer": "No, please go ahead.",
+      "explanation": "問位子有沒有人 → No（沒人）, please go ahead.",
+      "optionNotes": {
+        "I'll take the bus.": "take 的聲音陷阱",
+        "It's a comfortable seat.": "seat 的聲音陷阱",
+        "Yes, I took it yesterday.": "take 的時態陷阱"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-173",
+      "type": "multiple_choice",
+      "passage": "W: Where did you put the sales report?",
+      "glossary": {
+        "sales report": "銷售報告"
+      },
+      "passageTranslation": "女：你把銷售報告放在哪裡？\n（正解：我寄到你信箱了。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "Sales went up.",
+        "I e-mailed it to you.",
+        "Last Monday.",
+        "Put it on, please."
+      ],
+      "answer": "I e-mailed it to you.",
+      "explanation": "Where 問位置 → 「寄到信箱」是間接說明報告在哪裡。",
+      "optionNotes": {
+        "Sales went up.": "sales 的聲音陷阱",
+        "Put it on, please.": "put 的聲音陷阱",
+        "Last Monday.": "回答時間"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-174",
+      "type": "multiple_choice",
+      "passage": "M: Do you know if the elevator is working again?",
+      "glossary": {
+        "elevator": "電梯"
+      },
+      "passageTranslation": "男：你知道電梯修好了嗎？\n（正解：還沒，今天下午才會修好。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "Yes, I know him.",
+        "I work on the fifth floor.",
+        "It's a new elevator.",
+        "Not until this afternoon."
+      ],
+      "answer": "Not until this afternoon.",
+      "explanation": "間接問句問電梯能不能用 → 「要到下午」。",
+      "optionNotes": {
+        "I work on the fifth floor.": "working / work 的聲音陷阱",
+        "Yes, I know him.": "know 的陷阱",
+        "It's a new elevator.": "elevator 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-175",
+      "type": "multiple_choice",
+      "passage": "W: You've met our new marketing director, haven't you?",
+      "glossary": {
+        "director": "總監"
+      },
+      "passageTranslation": "女：你見過我們新的行銷總監了，對吧？\n（正解：還沒，今天下午會見到。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "Yes, the meeting room.",
+        "She directed the film.",
+        "The market is busy.",
+        "Not yet, but I will this afternoon."
+      ],
+      "answer": "Not yet, but I will this afternoon.",
+      "explanation": "附加問句 → 照實回答有沒有見過。",
+      "optionNotes": {
+        "The market is busy.": "marketing / market 的聲音陷阱",
+        "She directed the film.": "director / directed 的聲音陷阱",
+        "Yes, the meeting room.": "met / meeting 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "marketing"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-176",
+      "type": "multiple_choice",
+      "passage": "M: Should I print the slides or send them by e-mail?",
+      "glossary": {
+        "slides": "簡報投影片"
+      },
+      "passageTranslation": "男：投影片要印出來還是用 email 寄？\n（正解：寄 email 就好，可以省紙。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "I slid on the ice.",
+        "The printer is new.",
+        "Yes, you should.",
+        "E-mail is fine. Let's save paper."
+      ],
+      "answer": "E-mail is fine. Let's save paper.",
+      "explanation": "選擇疑問句 → 選一個。",
+      "optionNotes": {
+        "Yes, you should.": "選擇疑問句不能用 Yes 回答",
+        "The printer is new.": "print / printer 的聲音陷阱",
+        "I slid on the ice.": "slides / slid 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-177",
+      "type": "multiple_choice",
+      "passage": "W: The client wants to move the meeting to Thursday.",
+      "glossary": {
+        "client": "客戶",
+        "move": "更改（時間）"
+      },
+      "passageTranslation": "女：客戶想把會議改到週四。\n（正解：我查一下我的行程。）",
+      "listening": true,
+      "prompt": "Choose the best response.",
+      "options": [
+        "Let me check my schedule.",
+        "They moved last year.",
+        "Yes, the client is here.",
+        "On Tuesday morning."
+      ],
+      "answer": "Let me check my schedule.",
+      "explanation": "直述句（通知改期）→ 回應「我確認行程」。",
+      "optionNotes": {
+        "They moved last year.": "move（搬家）的聲音陷阱",
+        "On Tuesday morning.": "Thursday / Tuesday 的發音陷阱",
+        "Yes, the client is here.": "client 的聲音陷阱"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "work"
+      ],
+      "skills": [
+        "part2",
+        "response"
+      ]
+    },
+    {
+      "id": "toeic-listen-178",
+      "type": "multiple_choice",
+      "passage": "W: Hi, Mark. Are you going to the trade show in Seoul next month?\nM: I was planning to, but my manager wants me to stay here and finish the product launch.\nW: That's a shame. We'll be showing our new line of kitchen appliances there.\nM: I know. Could you collect some brochures from our competitors for me? I'd like to see what they're offering.\nW: Sure, no problem. I'll bring back anything that looks useful.",
+      "glossary": {
+        "trade show": "商展",
+        "product launch": "產品發表",
+        "line": "產品系列",
+        "kitchen appliance": "廚房家電",
+        "collect": "蒐集",
+        "brochure": "手冊",
+        "competitor": "競爭對手"
+      },
+      "passageTranslation": "女：嗨 Mark，你下個月會去首爾的商展嗎？\n男：我本來打算去，但我主管要我留下來把產品發表做完。\n女：真可惜。我們會在那邊展出新的廚房家電系列。\n男：我知道。妳可以幫我蒐集一些競爭對手的手冊嗎？我想看看他們推出了什麼。\n女：當然，沒問題。看起來有用的我都會帶回來。",
+      "listening": true,
+      "prompt": "Why will the man not go to the trade show?",
+      "options": [
+        "He has a medical appointment.",
+        "He has to finish a product launch.",
+        "He is going on vacation.",
+        "The trade show was canceled."
+      ],
+      "answer": "He has to finish a product launch.",
+      "explanation": "my manager wants me to stay here and finish the product launch。",
+      "optionNotes": {
+        "He is going on vacation.": "沒有提到",
+        "The trade show was canceled.": "商展照常舉行",
+        "He has a medical appointment.": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-179",
+      "type": "multiple_choice",
+      "passage": "W: Hi, Mark. Are you going to the trade show in Seoul next month?\nM: I was planning to, but my manager wants me to stay here and finish the product launch.\nW: That's a shame. We'll be showing our new line of kitchen appliances there.\nM: I know. Could you collect some brochures from our competitors for me? I'd like to see what they're offering.\nW: Sure, no problem. I'll bring back anything that looks useful.",
+      "glossary": {
+        "trade show": "商展",
+        "product launch": "產品發表",
+        "line": "產品系列",
+        "kitchen appliance": "廚房家電",
+        "collect": "蒐集",
+        "brochure": "手冊",
+        "competitor": "競爭對手"
+      },
+      "passageTranslation": "女：嗨 Mark，你下個月會去首爾的商展嗎？\n男：我本來打算去，但我主管要我留下來把產品發表做完。\n女：真可惜。我們會在那邊展出新的廚房家電系列。\n男：我知道。妳可以幫我蒐集一些競爭對手的手冊嗎？我想看看他們推出了什麼。\n女：當然，沒問題。看起來有用的我都會帶回來。",
+      "listening": true,
+      "prompt": "What will the company show at the trade show?",
+      "options": [
+        "Sports equipment",
+        "Office furniture",
+        "Kitchen appliances",
+        "Mobile phones"
+      ],
+      "answer": "Kitchen appliances",
+      "explanation": "We'll be showing our new line of kitchen appliances。",
+      "optionNotes": {
+        "Office furniture": "沒有提到",
+        "Sports equipment": "沒有提到",
+        "Mobile phones": "沒有提到"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-180",
+      "type": "multiple_choice",
+      "passage": "W: Hi, Mark. Are you going to the trade show in Seoul next month?\nM: I was planning to, but my manager wants me to stay here and finish the product launch.\nW: That's a shame. We'll be showing our new line of kitchen appliances there.\nM: I know. Could you collect some brochures from our competitors for me? I'd like to see what they're offering.\nW: Sure, no problem. I'll bring back anything that looks useful.",
+      "glossary": {
+        "trade show": "商展",
+        "product launch": "產品發表",
+        "line": "產品系列",
+        "kitchen appliance": "廚房家電",
+        "collect": "蒐集",
+        "brochure": "手冊",
+        "competitor": "競爭對手"
+      },
+      "passageTranslation": "女：嗨 Mark，你下個月會去首爾的商展嗎？\n男：我本來打算去，但我主管要我留下來把產品發表做完。\n女：真可惜。我們會在那邊展出新的廚房家電系列。\n男：我知道。妳可以幫我蒐集一些競爭對手的手冊嗎？我想看看他們推出了什麼。\n女：當然，沒問題。看起來有用的我都會帶回來。",
+      "listening": true,
+      "prompt": "What does the man ask the woman to do?",
+      "options": [
+        "Talk to his manager",
+        "Give a presentation for him",
+        "Book a hotel in Seoul",
+        "Bring back competitors' brochures"
+      ],
+      "answer": "Bring back competitors' brochures",
+      "explanation": "Could you collect some brochures from our competitors for me?",
+      "optionNotes": {
+        "Give a presentation for him": "沒有提到",
+        "Book a hotel in Seoul": "沒有提到",
+        "Talk to his manager": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "business"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-181",
+      "type": "multiple_choice",
+      "passage": "M: Good morning, City Dental Clinic. How can I help you?\nW: Hi, I'd like to make an appointment for a cleaning. Do you have anything available this Saturday?\nM: Let me see... I'm sorry, Saturday is fully booked. The earliest opening is next Tuesday at ten.\nW: I work on weekdays, but I could come during my lunch break. Is there anything around noon?\nM: Yes, we have twelve fifteen on Tuesday.\nW: Perfect. I'll take that.",
+      "glossary": {
+        "dental clinic": "牙醫診所",
+        "appointment": "預約",
+        "cleaning": "洗牙",
+        "fully booked": "約滿",
+        "opening": "空檔",
+        "lunch break": "午休"
+      },
+      "passageTranslation": "男：早安，城市牙醫診所，請問需要什麼服務？\n女：你好，我想預約洗牙。這週六有空檔嗎？\n男：我看一下……抱歉，週六已經約滿了。最早的空檔是下週二早上十點。\n女：我平日要上班，但可以利用午休時間過去。中午前後有時段嗎？\n男：有，週二 12:15 可以。\n女：太好了，就約那個時間。",
+      "listening": true,
+      "prompt": "Why is the woman calling?",
+      "options": [
+        "To ask about a bill",
+        "To cancel an appointment",
+        "To apply for a job",
+        "To make an appointment"
+      ],
+      "answer": "To make an appointment",
+      "explanation": "I'd like to make an appointment for a cleaning。",
+      "optionNotes": {
+        "To cancel an appointment": "相反",
+        "To ask about a bill": "沒有提到帳單",
+        "To apply for a job": "沒有提到"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part3",
+        "main-idea"
+      ]
+    },
+    {
+      "id": "toeic-listen-182",
+      "type": "multiple_choice",
+      "passage": "M: Good morning, City Dental Clinic. How can I help you?\nW: Hi, I'd like to make an appointment for a cleaning. Do you have anything available this Saturday?\nM: Let me see... I'm sorry, Saturday is fully booked. The earliest opening is next Tuesday at ten.\nW: I work on weekdays, but I could come during my lunch break. Is there anything around noon?\nM: Yes, we have twelve fifteen on Tuesday.\nW: Perfect. I'll take that.",
+      "glossary": {
+        "dental clinic": "牙醫診所",
+        "appointment": "預約",
+        "cleaning": "洗牙",
+        "fully booked": "約滿",
+        "opening": "空檔",
+        "lunch break": "午休"
+      },
+      "passageTranslation": "男：早安，城市牙醫診所，請問需要什麼服務？\n女：你好，我想預約洗牙。這週六有空檔嗎？\n男：我看一下……抱歉，週六已經約滿了。最早的空檔是下週二早上十點。\n女：我平日要上班，但可以利用午休時間過去。中午前後有時段嗎？\n男：有，週二 12:15 可以。\n女：太好了，就約那個時間。",
+      "listening": true,
+      "prompt": "What problem does the man mention?",
+      "options": [
+        "The price has increased.",
+        "The clinic is closed on Tuesday.",
+        "Saturday has no openings.",
+        "The dentist is sick."
+      ],
+      "answer": "Saturday has no openings.",
+      "explanation": "Saturday is fully booked。",
+      "optionNotes": {
+        "The clinic is closed on Tuesday.": "週二有空檔",
+        "The dentist is sick.": "沒有提到",
+        "The price has increased.": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-183",
+      "type": "multiple_choice",
+      "passage": "M: Good morning, City Dental Clinic. How can I help you?\nW: Hi, I'd like to make an appointment for a cleaning. Do you have anything available this Saturday?\nM: Let me see... I'm sorry, Saturday is fully booked. The earliest opening is next Tuesday at ten.\nW: I work on weekdays, but I could come during my lunch break. Is there anything around noon?\nM: Yes, we have twelve fifteen on Tuesday.\nW: Perfect. I'll take that.",
+      "glossary": {
+        "dental clinic": "牙醫診所",
+        "appointment": "預約",
+        "cleaning": "洗牙",
+        "fully booked": "約滿",
+        "opening": "空檔",
+        "lunch break": "午休"
+      },
+      "passageTranslation": "男：早安，城市牙醫診所，請問需要什麼服務？\n女：你好，我想預約洗牙。這週六有空檔嗎？\n男：我看一下……抱歉，週六已經約滿了。最早的空檔是下週二早上十點。\n女：我平日要上班，但可以利用午休時間過去。中午前後有時段嗎？\n男：有，週二 12:15 可以。\n女：太好了，就約那個時間。",
+      "listening": true,
+      "prompt": "When will the woman most likely visit the clinic?",
+      "options": [
+        "Tuesday at 10:00",
+        "Tuesday at 12:15",
+        "Saturday at noon",
+        "Saturday at 10:00"
+      ],
+      "answer": "Tuesday at 12:15",
+      "explanation": "她說只能午休時間去，男生提供週二 12:15，她說 Perfect. I'll take that.",
+      "optionNotes": {
+        "Saturday at 10:00": "週六已約滿",
+        "Tuesday at 10:00": "她平日上班，十點不行",
+        "Saturday at noon": "週六已約滿"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part3",
+        "inference"
+      ]
+    },
+    {
+      "id": "toeic-listen-184",
+      "type": "multiple_choice",
+      "passage": "W: Kevin, I heard the client loved your design for their new website.\nM: Thanks! They did, but they asked for a few changes. They'd like the menu at the top instead of on the side.\nW: That shouldn't take long. When do they need the final version?\nM: By the end of next week. But I'm also working on the mobile app for another client.\nW: I can help with the website changes if you want. I just finished my last project.\nM: That would be great. I'll send you the files this afternoon.",
+      "glossary": {
+        "client": "客戶",
+        "design": "設計",
+        "menu": "選單",
+        "instead of": "而不是",
+        "final version": "最終版",
+        "mobile app": "手機應用程式"
+      },
+      "passageTranslation": "女：Kevin，聽說客戶很喜歡你幫他們做的新網站設計。\n男：謝謝！他們很喜歡，不過要求改幾個地方。他們想把選單放在上方，而不是側邊。\n女：那應該不會花太多時間。他們什麼時候要最終版？\n男：下週結束前。但我同時也在做另一個客戶的手機 App。\n女：你需要的話，網站的修改我可以幫忙。我剛做完上一個專案。\n男：那太好了，我今天下午把檔案寄給妳。",
+      "listening": true,
+      "prompt": "What change did the client request?",
+      "options": [
+        "Making the text larger",
+        "Moving the menu to the top",
+        "Adding more photos",
+        "Changing the colors"
+      ],
+      "answer": "Moving the menu to the top",
+      "explanation": "They'd like the menu at the top instead of on the side。",
+      "optionNotes": {
+        "Changing the colors": "沒有提到",
+        "Adding more photos": "沒有提到",
+        "Making the text larger": "沒有提到"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-185",
+      "type": "multiple_choice",
+      "passage": "W: Kevin, I heard the client loved your design for their new website.\nM: Thanks! They did, but they asked for a few changes. They'd like the menu at the top instead of on the side.\nW: That shouldn't take long. When do they need the final version?\nM: By the end of next week. But I'm also working on the mobile app for another client.\nW: I can help with the website changes if you want. I just finished my last project.\nM: That would be great. I'll send you the files this afternoon.",
+      "glossary": {
+        "client": "客戶",
+        "design": "設計",
+        "menu": "選單",
+        "instead of": "而不是",
+        "final version": "最終版",
+        "mobile app": "手機應用程式"
+      },
+      "passageTranslation": "女：Kevin，聽說客戶很喜歡你幫他們做的新網站設計。\n男：謝謝！他們很喜歡，不過要求改幾個地方。他們想把選單放在上方，而不是側邊。\n女：那應該不會花太多時間。他們什麼時候要最終版？\n男：下週結束前。但我同時也在做另一個客戶的手機 App。\n女：你需要的話，網站的修改我可以幫忙。我剛做完上一個專案。\n男：那太好了，我今天下午把檔案寄給妳。",
+      "listening": true,
+      "prompt": "Why does the woman offer to help?",
+      "options": [
+        "She has finished her last project.",
+        "She knows the client well.",
+        "She designed the mobile app.",
+        "She is the man's manager."
+      ],
+      "answer": "She has finished her last project.",
+      "explanation": "I can help… I just finished my last project。",
+      "optionNotes": {
+        "She designed the mobile app.": "做 App 的是男生",
+        "She knows the client well.": "沒有提到",
+        "She is the man's manager.": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-listen-186",
+      "type": "multiple_choice",
+      "passage": "W: Kevin, I heard the client loved your design for their new website.\nM: Thanks! They did, but they asked for a few changes. They'd like the menu at the top instead of on the side.\nW: That shouldn't take long. When do they need the final version?\nM: By the end of next week. But I'm also working on the mobile app for another client.\nW: I can help with the website changes if you want. I just finished my last project.\nM: That would be great. I'll send you the files this afternoon.",
+      "glossary": {
+        "client": "客戶",
+        "design": "設計",
+        "menu": "選單",
+        "instead of": "而不是",
+        "final version": "最終版",
+        "mobile app": "手機應用程式"
+      },
+      "passageTranslation": "女：Kevin，聽說客戶很喜歡你幫他們做的新網站設計。\n男：謝謝！他們很喜歡，不過要求改幾個地方。他們想把選單放在上方，而不是側邊。\n女：那應該不會花太多時間。他們什麼時候要最終版？\n男：下週結束前。但我同時也在做另一個客戶的手機 App。\n女：你需要的話，網站的修改我可以幫忙。我剛做完上一個專案。\n男：那太好了，我今天下午把檔案寄給妳。",
+      "listening": true,
+      "prompt": "What will the man do this afternoon?",
+      "options": [
+        "Start a new project",
+        "Meet the client",
+        "Send some files",
+        "Test the mobile app"
+      ],
+      "answer": "Send some files",
+      "explanation": "I'll send you the files this afternoon。",
+      "optionNotes": {
+        "Meet the client": "沒有提到",
+        "Start a new project": "沒有提到",
+        "Test the mobile app": "沒有提到"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part3",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-read-085",
+      "type": "multiple_choice",
+      "passage": "Riverside Bakery — Now Open on Sundays!\n\nStarting this month, Riverside Bakery will be open every Sunday from 8 a.m. to 2 p.m. Enjoy our freshly baked bread, cakes and coffee seven days a week. To celebrate, every customer who visits on a Sunday in May will receive a free cookie with any purchase. We also take orders for birthday cakes. Please order at least three days in advance by phone or on our website.",
+      "glossary": {
+        "freshly baked": "現烤的",
+        "celebrate": "慶祝",
+        "purchase": "購買",
+        "take orders": "接受訂購",
+        "in advance": "事先"
+      },
+      "passageTranslation": "Riverside 烘焙坊 — 週日也營業了！\n\n從本月起，Riverside 烘焙坊每週日早上 8 點到下午 2 點營業。一週七天都能享用我們現烤的麵包、蛋糕和咖啡。為了慶祝，5 月的週日來店消費，任何購買都送一片餅乾。我們也接受生日蛋糕訂購，請至少提前三天透過電話或網站訂購。",
+      "prompt": "What is the main purpose of the notice?",
+      "options": [
+        "To advertise a job opening",
+        "To announce a price increase",
+        "To introduce a new menu",
+        "To announce new opening hours"
+      ],
+      "answer": "To announce new opening hours",
+      "explanation": "Now Open on Sundays! → 宣布新增週日營業。",
+      "optionNotes": {
+        "To introduce a new menu": "沒有新菜單",
+        "To advertise a job opening": "沒有徵人",
+        "To announce a price increase": "沒有漲價"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part7",
+        "main-idea"
+      ]
+    },
+    {
+      "id": "toeic-read-086",
+      "type": "multiple_choice",
+      "passage": "Riverside Bakery — Now Open on Sundays!\n\nStarting this month, Riverside Bakery will be open every Sunday from 8 a.m. to 2 p.m. Enjoy our freshly baked bread, cakes and coffee seven days a week. To celebrate, every customer who visits on a Sunday in May will receive a free cookie with any purchase. We also take orders for birthday cakes. Please order at least three days in advance by phone or on our website.",
+      "glossary": {
+        "freshly baked": "現烤的",
+        "celebrate": "慶祝",
+        "purchase": "購買",
+        "take orders": "接受訂購",
+        "in advance": "事先"
+      },
+      "passageTranslation": "Riverside 烘焙坊 — 週日也營業了！\n\n從本月起，Riverside 烘焙坊每週日早上 8 點到下午 2 點營業。一週七天都能享用我們現烤的麵包、蛋糕和咖啡。為了慶祝，5 月的週日來店消費，任何購買都送一片餅乾。我們也接受生日蛋糕訂購，請至少提前三天透過電話或網站訂購。",
+      "prompt": "What will customers receive on Sundays in May?",
+      "options": [
+        "A discount on coffee",
+        "A membership card",
+        "A free birthday cake",
+        "A free cookie with a purchase"
+      ],
+      "answer": "A free cookie with a purchase",
+      "explanation": "every customer who visits on a Sunday in May will receive a free cookie with any purchase。",
+      "optionNotes": {
+        "A free birthday cake": "蛋糕要訂購付費",
+        "A discount on coffee": "沒有提到",
+        "A membership card": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part7",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-read-087",
+      "type": "multiple_choice",
+      "passage": "Riverside Bakery — Now Open on Sundays!\n\nStarting this month, Riverside Bakery will be open every Sunday from 8 a.m. to 2 p.m. Enjoy our freshly baked bread, cakes and coffee seven days a week. To celebrate, every customer who visits on a Sunday in May will receive a free cookie with any purchase. We also take orders for birthday cakes. Please order at least three days in advance by phone or on our website.",
+      "glossary": {
+        "freshly baked": "現烤的",
+        "celebrate": "慶祝",
+        "purchase": "購買",
+        "take orders": "接受訂購",
+        "in advance": "事先"
+      },
+      "passageTranslation": "Riverside 烘焙坊 — 週日也營業了！\n\n從本月起，Riverside 烘焙坊每週日早上 8 點到下午 2 點營業。一週七天都能享用我們現烤的麵包、蛋糕和咖啡。為了慶祝，5 月的週日來店消費，任何購買都送一片餅乾。我們也接受生日蛋糕訂購，請至少提前三天透過電話或網站訂購。",
+      "prompt": "What is indicated about birthday cakes?",
+      "options": [
+        "They must be ordered in advance.",
+        "They can be ordered only in person.",
+        "They are free in May.",
+        "They are sold only on Sundays."
+      ],
+      "answer": "They must be ordered in advance.",
+      "explanation": "Please order at least three days in advance by phone or on our website.",
+      "optionNotes": {
+        "They are sold only on Sundays.": "沒有限制",
+        "They can be ordered only in person.": "可以電話或網站訂",
+        "They are free in May.": "送的是餅乾"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part7",
+        "inference"
+      ]
+    },
+    {
+      "id": "toeic-read-088",
+      "type": "multiple_choice",
+      "passage": "Kenji Mori [9:12 a.m.]\nHi Lisa, the projector in Meeting Room B isn't working. My presentation starts at ten.\n\nLisa Chen [9:14 a.m.]\nOh no. Room C is free all morning, and its projector was just replaced.\n\nKenji Mori [9:15 a.m.]\nGreat, can I use it?\n\nLisa Chen [9:16 a.m.]\nI've just booked it for you from 9:30. I'll also put a sign on Room B's door so your guests know where to go.\n\nKenji Mori [9:17 a.m.]\nYou're a lifesaver. Thanks!",
+      "glossary": {
+        "projector": "投影機",
+        "presentation": "簡報",
+        "free": "空著的",
+        "replace": "更換",
+        "book": "預訂",
+        "sign": "告示",
+        "lifesaver": "救星"
+      },
+      "passageTranslation": "Kenji Mori［上午 9:12］\n嗨 Lisa，B 會議室的投影機壞了。我的簡報十點開始。\n\nLisa Chen［上午 9:14］\n糟糕。C 會議室整個早上都沒人用，而且它的投影機剛換新。\n\nKenji Mori［上午 9:15］\n太好了，我可以用嗎？\n\nLisa Chen［上午 9:16］\n我剛幫你訂了，從 9:30 開始。我也會在 B 會議室門口貼告示，讓你的客人知道要去哪裡。\n\nKenji Mori［上午 9:17］\n妳真是救星，謝謝！",
+      "prompt": "What problem does Mr. Mori have?",
+      "options": [
+        "His presentation file is missing.",
+        "His guests are late.",
+        "Meeting Room C is locked.",
+        "A projector is not working."
+      ],
+      "answer": "A projector is not working.",
+      "explanation": "the projector in Meeting Room B isn't working。",
+      "optionNotes": {
+        "His presentation file is missing.": "沒有提到",
+        "His guests are late.": "沒有提到",
+        "Meeting Room C is locked.": "C 會議室是空的"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part7",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-read-089",
+      "type": "multiple_choice",
+      "passage": "Kenji Mori [9:12 a.m.]\nHi Lisa, the projector in Meeting Room B isn't working. My presentation starts at ten.\n\nLisa Chen [9:14 a.m.]\nOh no. Room C is free all morning, and its projector was just replaced.\n\nKenji Mori [9:15 a.m.]\nGreat, can I use it?\n\nLisa Chen [9:16 a.m.]\nI've just booked it for you from 9:30. I'll also put a sign on Room B's door so your guests know where to go.\n\nKenji Mori [9:17 a.m.]\nYou're a lifesaver. Thanks!",
+      "glossary": {
+        "projector": "投影機",
+        "presentation": "簡報",
+        "free": "空著的",
+        "replace": "更換",
+        "book": "預訂",
+        "sign": "告示",
+        "lifesaver": "救星"
+      },
+      "passageTranslation": "Kenji Mori［上午 9:12］\n嗨 Lisa，B 會議室的投影機壞了。我的簡報十點開始。\n\nLisa Chen［上午 9:14］\n糟糕。C 會議室整個早上都沒人用，而且它的投影機剛換新。\n\nKenji Mori［上午 9:15］\n太好了，我可以用嗎？\n\nLisa Chen［上午 9:16］\n我剛幫你訂了，從 9:30 開始。我也會在 B 會議室門口貼告示，讓你的客人知道要去哪裡。\n\nKenji Mori［上午 9:17］\n妳真是救星，謝謝！",
+      "prompt": "What does Ms. Chen say she will do?",
+      "options": [
+        "Put a sign on a door",
+        "Repair the projector",
+        "Start the presentation",
+        "Call the guests"
+      ],
+      "answer": "Put a sign on a door",
+      "explanation": "I'll also put a sign on Room B's door。",
+      "optionNotes": {
+        "Repair the projector": "她沒有說要修",
+        "Call the guests": "她是用告示，不是打電話",
+        "Start the presentation": "簡報是 Kenji 的"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part7",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-read-090",
+      "type": "multiple_choice",
+      "passage": "Kenji Mori [9:12 a.m.]\nHi Lisa, the projector in Meeting Room B isn't working. My presentation starts at ten.\n\nLisa Chen [9:14 a.m.]\nOh no. Room C is free all morning, and its projector was just replaced.\n\nKenji Mori [9:15 a.m.]\nGreat, can I use it?\n\nLisa Chen [9:16 a.m.]\nI've just booked it for you from 9:30. I'll also put a sign on Room B's door so your guests know where to go.\n\nKenji Mori [9:17 a.m.]\nYou're a lifesaver. Thanks!",
+      "glossary": {
+        "projector": "投影機",
+        "presentation": "簡報",
+        "free": "空著的",
+        "replace": "更換",
+        "book": "預訂",
+        "sign": "告示",
+        "lifesaver": "救星"
+      },
+      "passageTranslation": "Kenji Mori［上午 9:12］\n嗨 Lisa，B 會議室的投影機壞了。我的簡報十點開始。\n\nLisa Chen［上午 9:14］\n糟糕。C 會議室整個早上都沒人用，而且它的投影機剛換新。\n\nKenji Mori［上午 9:15］\n太好了，我可以用嗎？\n\nLisa Chen［上午 9:16］\n我剛幫你訂了，從 9:30 開始。我也會在 B 會議室門口貼告示，讓你的客人知道要去哪裡。\n\nKenji Mori［上午 9:17］\n妳真是救星，謝謝！",
+      "prompt": "At 9:17 a.m., what does Mr. Mori mean when he writes, \"You're a lifesaver\"?",
+      "options": [
+        "He thinks Ms. Chen saved someone's life.",
+        "He is worried about the presentation.",
+        "He is grateful for Ms. Chen's help.",
+        "He wants Ms. Chen to join the meeting."
+      ],
+      "answer": "He is grateful for Ms. Chen's help.",
+      "explanation": "意圖題：lifesaver（救星）是感謝對方及時幫忙的說法，不是字面上的「救命」。",
+      "optionNotes": {
+        "He thinks Ms. Chen saved someone's life.": "字面意思的陷阱",
+        "He wants Ms. Chen to join the meeting.": "沒有邀請",
+        "He is worried about the presentation.": "問題已解決，他在道謝"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "office"
+      ],
+      "skills": [
+        "part7",
+        "intent"
+      ]
+    },
+    {
+      "id": "toeic-read-091",
+      "type": "multiple_choice",
+      "passage": "NOTICE TO ALL TENANTS\n\nThe annual fire safety inspection will take place on Wednesday, October 15, between 9 a.m. and 4 p.m. An inspector will need to enter each unit to check the smoke detectors. If you will not be at home, building staff will let the inspector in. Please make sure that the area around your smoke detector is clear. Tenants with pets should keep them in a closed room during the inspection. Questions may be directed to the management office at 555-0142.",
+      "glossary": {
+        "tenant": "房客",
+        "annual": "年度的",
+        "inspection": "檢查",
+        "inspector": "檢查員",
+        "unit": "（公寓的）單位",
+        "smoke detector": "煙霧偵測器",
+        "clear": "淨空的",
+        "be directed to": "洽詢"
+      },
+      "passageTranslation": "致全體房客通知\n\n年度消防安全檢查將於 10 月 15 日（週三）上午 9 點到下午 4 點進行。檢查員需要進入每一戶檢查煙霧偵測器。如果你當天不在家，大樓人員會讓檢查員進入。請確認煙霧偵測器周圍沒有堆放物品。養寵物的房客在檢查期間請把寵物關在房間裡。如有疑問，請洽管理室 555-0142。",
+      "prompt": "What is the purpose of the notice?",
+      "options": [
+        "To report a fire",
+        "To introduce a new building manager",
+        "To inform tenants about an inspection",
+        "To announce a rent increase"
+      ],
+      "answer": "To inform tenants about an inspection",
+      "explanation": "The annual fire safety inspection will take place… → 通知檢查。",
+      "optionNotes": {
+        "To announce a rent increase": "沒有提到房租",
+        "To introduce a new building manager": "沒有提到",
+        "To report a fire": "是例行檢查，不是火災"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part7",
+        "main-idea"
+      ]
+    },
+    {
+      "id": "toeic-read-092",
+      "type": "multiple_choice",
+      "passage": "NOTICE TO ALL TENANTS\n\nThe annual fire safety inspection will take place on Wednesday, October 15, between 9 a.m. and 4 p.m. An inspector will need to enter each unit to check the smoke detectors. If you will not be at home, building staff will let the inspector in. Please make sure that the area around your smoke detector is clear. Tenants with pets should keep them in a closed room during the inspection. Questions may be directed to the management office at 555-0142.",
+      "glossary": {
+        "tenant": "房客",
+        "annual": "年度的",
+        "inspection": "檢查",
+        "inspector": "檢查員",
+        "unit": "（公寓的）單位",
+        "smoke detector": "煙霧偵測器",
+        "clear": "淨空的",
+        "be directed to": "洽詢"
+      },
+      "passageTranslation": "致全體房客通知\n\n年度消防安全檢查將於 10 月 15 日（週三）上午 9 點到下午 4 點進行。檢查員需要進入每一戶檢查煙霧偵測器。如果你當天不在家，大樓人員會讓檢查員進入。請確認煙霧偵測器周圍沒有堆放物品。養寵物的房客在檢查期間請把寵物關在房間裡。如有疑問，請洽管理室 555-0142。",
+      "prompt": "What will happen if a tenant is not at home?",
+      "options": [
+        "Building staff will let the inspector in.",
+        "The inspector will come back another day.",
+        "The inspection will be canceled.",
+        "The tenant must pay a fee."
+      ],
+      "answer": "Building staff will let the inspector in.",
+      "explanation": "If you will not be at home, building staff will let the inspector in.",
+      "optionNotes": {
+        "The inspection will be canceled.": "不會取消",
+        "The tenant must pay a fee.": "沒有提到",
+        "The inspector will come back another day.": "沒有提到"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part7",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-read-093",
+      "type": "multiple_choice",
+      "passage": "NOTICE TO ALL TENANTS\n\nThe annual fire safety inspection will take place on Wednesday, October 15, between 9 a.m. and 4 p.m. An inspector will need to enter each unit to check the smoke detectors. If you will not be at home, building staff will let the inspector in. Please make sure that the area around your smoke detector is clear. Tenants with pets should keep them in a closed room during the inspection. Questions may be directed to the management office at 555-0142.",
+      "glossary": {
+        "tenant": "房客",
+        "annual": "年度的",
+        "inspection": "檢查",
+        "inspector": "檢查員",
+        "unit": "（公寓的）單位",
+        "smoke detector": "煙霧偵測器",
+        "clear": "淨空的",
+        "be directed to": "洽詢"
+      },
+      "passageTranslation": "致全體房客通知\n\n年度消防安全檢查將於 10 月 15 日（週三）上午 9 點到下午 4 點進行。檢查員需要進入每一戶檢查煙霧偵測器。如果你當天不在家，大樓人員會讓檢查員進入。請確認煙霧偵測器周圍沒有堆放物品。養寵物的房客在檢查期間請把寵物關在房間裡。如有疑問，請洽管理室 555-0142。",
+      "prompt": "What are tenants with pets asked to do?",
+      "options": [
+        "Call the management office",
+        "Register their pets",
+        "Take their pets outside",
+        "Keep their pets in a closed room"
+      ],
+      "answer": "Keep their pets in a closed room",
+      "explanation": "Tenants with pets should keep them in a closed room during the inspection.",
+      "optionNotes": {
+        "Take their pets outside": "沒有要求帶出去",
+        "Register their pets": "沒有提到",
+        "Call the management office": "有疑問才需要打"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "daily-life"
+      ],
+      "skills": [
+        "part7",
+        "detail"
+      ]
+    },
+    {
+      "id": "toeic-text-047",
+      "type": "grammar",
+      "passage": "Dear Customer,\n\nThank you for subscribing to Green Box, our weekly vegetable delivery service. Your first box will ___(1)___ on Monday, June 3. Each box contains fresh, seasonal vegetables from local farms. ___(2)___ If you will be away, you can pause your deliveries at any time through your online account. Please note that changes must be made ___(3)___ Friday at noon for the following week. We hope you enjoy ___(4)___ healthy, delicious meals with Green Box!\n\nThe Green Box Team",
+      "glossary": {
+        "subscribe": "訂閱",
+        "weekly": "每週的",
+        "delivery service": "配送服務",
+        "seasonal": "當季的",
+        "local farm": "在地農場",
+        "pause": "暫停",
+        "following week": "下一週"
+      },
+      "passageTranslation": "親愛的顧客您好：\n\n感謝您訂閱 Green Box 每週蔬菜配送服務。您的第一箱將於 6 月 3 日（週一）送達（arrive）。每一箱都有來自在地農場的新鮮當季蔬菜。每週的內容會依收成而不同。如果您外出不在家，隨時可以透過線上帳戶暫停配送。請注意，下一週的變更必須在週五中午之前（by）完成。希望您享受用 Green Box 做出（making）健康美味的餐點！\n\nGreen Box 團隊",
+      "prompt": "Choose the best answer for blank (1).",
+      "options": [
+        "arrival",
+        "arriving",
+        "arrived",
+        "arrive"
+      ],
+      "answer": "arrive",
+      "explanation": "will + 原形動詞 → arrive。",
+      "optionNotes": {
+        "arrival": "名詞",
+        "arriving": "will 後面接原形",
+        "arrived": "will 後面接原形"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part6",
+        "verb-form"
+      ]
+    },
+    {
+      "id": "toeic-text-048",
+      "type": "multiple_choice",
+      "passage": "Dear Customer,\n\nThank you for subscribing to Green Box, our weekly vegetable delivery service. Your first box will ___(1)___ on Monday, June 3. Each box contains fresh, seasonal vegetables from local farms. ___(2)___ If you will be away, you can pause your deliveries at any time through your online account. Please note that changes must be made ___(3)___ Friday at noon for the following week. We hope you enjoy ___(4)___ healthy, delicious meals with Green Box!\n\nThe Green Box Team",
+      "glossary": {
+        "subscribe": "訂閱",
+        "weekly": "每週的",
+        "delivery service": "配送服務",
+        "seasonal": "當季的",
+        "local farm": "在地農場",
+        "pause": "暫停",
+        "following week": "下一週"
+      },
+      "passageTranslation": "親愛的顧客您好：\n\n感謝您訂閱 Green Box 每週蔬菜配送服務。您的第一箱將於 6 月 3 日（週一）送達（arrive）。每一箱都有來自在地農場的新鮮當季蔬菜。每週的內容會依收成而不同。如果您外出不在家，隨時可以透過線上帳戶暫停配送。請注意，下一週的變更必須在週五中午之前（by）完成。希望您享受用 Green Box 做出（making）健康美味的餐點！\n\nGreen Box 團隊",
+      "prompt": "Choose the best sentence for blank (2).",
+      "options": [
+        "Please pay your bill by credit card only.",
+        "The contents change every week depending on the harvest.",
+        "We are hiring delivery drivers.",
+        "Our office is closed on Sundays."
+      ],
+      "answer": "The contents change every week depending on the harvest.",
+      "explanation": "句子插入題：前一句說每箱有當季蔬菜 → 接著補充內容每週隨收成不同。",
+      "optionNotes": {
+        "Our office is closed on Sundays.": "和蔬菜內容無關",
+        "Please pay your bill by credit card only.": "和前後文無關",
+        "We are hiring delivery drivers.": "和前後文無關"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part6",
+        "sentence-insertion"
+      ]
+    },
+    {
+      "id": "toeic-text-049",
+      "type": "grammar",
+      "passage": "Dear Customer,\n\nThank you for subscribing to Green Box, our weekly vegetable delivery service. Your first box will ___(1)___ on Monday, June 3. Each box contains fresh, seasonal vegetables from local farms. ___(2)___ If you will be away, you can pause your deliveries at any time through your online account. Please note that changes must be made ___(3)___ Friday at noon for the following week. We hope you enjoy ___(4)___ healthy, delicious meals with Green Box!\n\nThe Green Box Team",
+      "glossary": {
+        "subscribe": "訂閱",
+        "weekly": "每週的",
+        "delivery service": "配送服務",
+        "seasonal": "當季的",
+        "local farm": "在地農場",
+        "pause": "暫停",
+        "following week": "下一週"
+      },
+      "passageTranslation": "親愛的顧客您好：\n\n感謝您訂閱 Green Box 每週蔬菜配送服務。您的第一箱將於 6 月 3 日（週一）送達（arrive）。每一箱都有來自在地農場的新鮮當季蔬菜。每週的內容會依收成而不同。如果您外出不在家，隨時可以透過線上帳戶暫停配送。請注意，下一週的變更必須在週五中午之前（by）完成。希望您享受用 Green Box 做出（making）健康美味的餐點！\n\nGreen Box 團隊",
+      "prompt": "Choose the best answer for blank (3).",
+      "options": [
+        "by",
+        "since",
+        "until",
+        "during"
+      ],
+      "answer": "by",
+      "explanation": "by + 時間點：在…之前完成（期限）。",
+      "optionNotes": {
+        "until": "until 表示持續到某時，不用於期限",
+        "since": "since 接過去起點",
+        "during": "during 接一段期間"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part6",
+        "preposition"
+      ]
+    },
+    {
+      "id": "toeic-text-050",
+      "type": "grammar",
+      "passage": "Dear Customer,\n\nThank you for subscribing to Green Box, our weekly vegetable delivery service. Your first box will ___(1)___ on Monday, June 3. Each box contains fresh, seasonal vegetables from local farms. ___(2)___ If you will be away, you can pause your deliveries at any time through your online account. Please note that changes must be made ___(3)___ Friday at noon for the following week. We hope you enjoy ___(4)___ healthy, delicious meals with Green Box!\n\nThe Green Box Team",
+      "glossary": {
+        "subscribe": "訂閱",
+        "weekly": "每週的",
+        "delivery service": "配送服務",
+        "seasonal": "當季的",
+        "local farm": "在地農場",
+        "pause": "暫停",
+        "following week": "下一週"
+      },
+      "passageTranslation": "親愛的顧客您好：\n\n感謝您訂閱 Green Box 每週蔬菜配送服務。您的第一箱將於 6 月 3 日（週一）送達（arrive）。每一箱都有來自在地農場的新鮮當季蔬菜。每週的內容會依收成而不同。如果您外出不在家，隨時可以透過線上帳戶暫停配送。請注意，下一週的變更必須在週五中午之前（by）完成。希望您享受用 Green Box 做出（making）健康美味的餐點！\n\nGreen Box 團隊",
+      "prompt": "Choose the best answer for blank (4).",
+      "options": [
+        "to making",
+        "make",
+        "made",
+        "making"
+      ],
+      "answer": "making",
+      "explanation": "enjoy + V-ing：享受做…",
+      "optionNotes": {
+        "make": "enjoy 後面接 V-ing",
+        "to making": "enjoy 後面不接 to",
+        "made": "enjoy 後面接 V-ing"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "food"
+      ],
+      "skills": [
+        "part6",
+        "verb-form"
+      ]
+    },
+    {
+      "id": "toeic-text-051",
+      "type": "grammar",
+      "passage": "To: All Staff\nFrom: IT Department\nSubject: Password Update\n\nFor security reasons, all employees are required to change their computer passwords ___(1)___ the end of this month. New passwords must be at least 12 characters long and include numbers and symbols. ___(2)___, please do not use the same password for more than one account. ___(3)___ If you have trouble, the IT help desk is available ___(4)___ 8 a.m. to 6 p.m. on weekdays.",
+      "glossary": {
+        "security": "安全",
+        "be required to": "被要求",
+        "character": "字元",
+        "symbol": "符號",
+        "account": "帳號",
+        "help desk": "服務台"
+      },
+      "passageTranslation": "收件人：全體員工\n寄件人：資訊部\n主旨：更新密碼\n\n基於安全理由，所有員工都必須在本月底前（by）更改電腦密碼。新密碼至少要 12 個字元，並包含數字和符號。此外（In addition），請不要在多個帳號使用同一組密碼。變更密碼的步驟說明附在這封信中。如有困難，資訊服務台平日早上 8 點到（from … to）晚上 6 點都可以協助。",
+      "prompt": "Choose the best answer for blank (1).",
+      "options": [
+        "in",
+        "on",
+        "by",
+        "until"
+      ],
+      "answer": "by",
+      "explanation": "by the end of this month：在月底之前（期限）。",
+      "optionNotes": {
+        "until": "until 表示持續，不用於完成期限",
+        "on": "on 接日期",
+        "in": "in the end 是「最後」，語意不同"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part6",
+        "preposition"
+      ]
+    },
+    {
+      "id": "toeic-text-052",
+      "type": "multiple_choice",
+      "passage": "To: All Staff\nFrom: IT Department\nSubject: Password Update\n\nFor security reasons, all employees are required to change their computer passwords ___(1)___ the end of this month. New passwords must be at least 12 characters long and include numbers and symbols. ___(2)___, please do not use the same password for more than one account. ___(3)___ If you have trouble, the IT help desk is available ___(4)___ 8 a.m. to 6 p.m. on weekdays.",
+      "glossary": {
+        "security": "安全",
+        "be required to": "被要求",
+        "character": "字元",
+        "symbol": "符號",
+        "account": "帳號",
+        "help desk": "服務台"
+      },
+      "passageTranslation": "收件人：全體員工\n寄件人：資訊部\n主旨：更新密碼\n\n基於安全理由，所有員工都必須在本月底前（by）更改電腦密碼。新密碼至少要 12 個字元，並包含數字和符號。此外（In addition），請不要在多個帳號使用同一組密碼。變更密碼的步驟說明附在這封信中。如有困難，資訊服務台平日早上 8 點到（from … to）晚上 6 點都可以協助。",
+      "prompt": "Choose the best answer for blank (2).",
+      "options": [
+        "In addition",
+        "Otherwise",
+        "However",
+        "Therefore"
+      ],
+      "answer": "In addition",
+      "explanation": "前面講密碼規則，後面再補充另一條規則 → In addition（此外）。",
+      "optionNotes": {
+        "However": "前後沒有轉折",
+        "Therefore": "前後不是因果",
+        "Otherwise": "「否則」語意不通"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part6",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "toeic-text-053",
+      "type": "multiple_choice",
+      "passage": "To: All Staff\nFrom: IT Department\nSubject: Password Update\n\nFor security reasons, all employees are required to change their computer passwords ___(1)___ the end of this month. New passwords must be at least 12 characters long and include numbers and symbols. ___(2)___, please do not use the same password for more than one account. ___(3)___ If you have trouble, the IT help desk is available ___(4)___ 8 a.m. to 6 p.m. on weekdays.",
+      "glossary": {
+        "security": "安全",
+        "be required to": "被要求",
+        "character": "字元",
+        "symbol": "符號",
+        "account": "帳號",
+        "help desk": "服務台"
+      },
+      "passageTranslation": "收件人：全體員工\n寄件人：資訊部\n主旨：更新密碼\n\n基於安全理由，所有員工都必須在本月底前（by）更改電腦密碼。新密碼至少要 12 個字元，並包含數字和符號。此外（In addition），請不要在多個帳號使用同一組密碼。變更密碼的步驟說明附在這封信中。如有困難，資訊服務台平日早上 8 點到（from … to）晚上 6 點都可以協助。",
+      "prompt": "Choose the best sentence for blank (3).",
+      "options": [
+        "Our sales increased last quarter.",
+        "Please submit your vacation requests.",
+        "Instructions for changing your password are attached.",
+        "The cafeteria will close early on Friday."
+      ],
+      "answer": "Instructions for changing your password are attached.",
+      "explanation": "句子插入題：前面說要換密碼、後面說有困難找服務台 → 中間放「步驟說明附在信中」最通順。",
+      "optionNotes": {
+        "The cafeteria will close early on Friday.": "和密碼無關",
+        "Our sales increased last quarter.": "和密碼無關",
+        "Please submit your vacation requests.": "和密碼無關"
+      },
+      "difficulty": 2,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part6",
+        "sentence-insertion"
+      ]
+    },
+    {
+      "id": "toeic-text-054",
+      "type": "grammar",
+      "passage": "To: All Staff\nFrom: IT Department\nSubject: Password Update\n\nFor security reasons, all employees are required to change their computer passwords ___(1)___ the end of this month. New passwords must be at least 12 characters long and include numbers and symbols. ___(2)___, please do not use the same password for more than one account. ___(3)___ If you have trouble, the IT help desk is available ___(4)___ 8 a.m. to 6 p.m. on weekdays.",
+      "glossary": {
+        "security": "安全",
+        "be required to": "被要求",
+        "character": "字元",
+        "symbol": "符號",
+        "account": "帳號",
+        "help desk": "服務台"
+      },
+      "passageTranslation": "收件人：全體員工\n寄件人：資訊部\n主旨：更新密碼\n\n基於安全理由，所有員工都必須在本月底前（by）更改電腦密碼。新密碼至少要 12 個字元，並包含數字和符號。此外（In addition），請不要在多個帳號使用同一組密碼。變更密碼的步驟說明附在這封信中。如有困難，資訊服務台平日早上 8 點到（from … to）晚上 6 點都可以協助。",
+      "prompt": "Choose the best answer for blank (4).",
+      "options": [
+        "from",
+        "since",
+        "at",
+        "between"
+      ],
+      "answer": "from",
+      "explanation": "from A to B：從 A 到 B。",
+      "optionNotes": {
+        "between": "between 要搭配 and",
+        "since": "since 不和 to 搭配",
+        "at": "at 接單一時間點"
+      },
+      "difficulty": 1,
+      "tags": [
+        "toeic",
+        "tech"
+      ],
+      "skills": [
+        "part6",
+        "preposition"
       ]
     }
   ]
