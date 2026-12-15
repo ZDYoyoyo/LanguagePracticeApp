@@ -64,7 +64,13 @@ object ShareCardRenderer {
     fun share(context: Context, content: ShareCardContent) {
         val dir = File(context.cacheDir, "share").apply { mkdirs() }
         val file = File(dir, "english-practice-share.png")
-        file.outputStream().use { render(content).compress(Bitmap.CompressFormat.PNG, 100, it) }
+        // 存成檔案後立刻釋放約 5.8 MB 的點陣圖記憶體（Google Play 2027 年起要求控制記憶體用量）
+        val bmp = render(content)
+        try {
+            file.outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+        } finally {
+            bmp.recycle()
+        }
         val uri = FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "image/png"
