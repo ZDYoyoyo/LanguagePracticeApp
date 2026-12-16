@@ -2,3 +2,9 @@
 # 隱私權政策與刪除資料頁面要給 Google Play 審查機器人讀，GitHub 的 blob 頁面會對它回 503，所以改用 Pages
 title: 英語練習 English Practice
 description: DYoyo Studio
+# 只公開給用戶看的頁面；上架作業用的內部文件不放到網站上（repo 裡仍然看得到）
+exclude:
+  - play-data-safety.md
+  - play-store-listing.md
+  - release-checklist.md
+  - children-and-ads.md
