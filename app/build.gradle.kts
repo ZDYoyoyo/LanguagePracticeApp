@@ -32,7 +32,7 @@ android {
         targetSdk = 36
         // Play 每次上傳都要更大的 versionCode：CI 會用 VERSION_CODE（執行次數）自動遞增，本機建置用預設值
         versionCode = localProp("VERSION_CODE", "2").toInt()
-        versionName = "0.3.0"
+        versionName = "1.0.0"
 
         val bankUrl = (project.findProperty("questionBankBaseUrl") as String?) ?: ""
         buildConfigField("String", "QUESTION_BANK_BASE_URL", "\"$bankUrl\"")
